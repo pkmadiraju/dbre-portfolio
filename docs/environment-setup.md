@@ -65,17 +65,56 @@
 3. Open the repository's notes folder.
 4. Verify Daily Notes and Templates settings.
 
-## 5. Python
+## 5. Python Environment
 
-Installed versions on the original laptop:
+### Installed Python Versions
 
 - Python 3.15.3
 - Python 3.14.11
 - Python 3.9.5
 
-Initial Project-2027 Python version: 3.14.11
+### Project-2027 Python Configuration
 
-Python environment configuration and dependency instructions will be documented separately.
+- Project Python version: 3.14.11
+- Environment type: Python virtual environment
+- Environment directory: `.venv`
+- Virtual environment interpreter: `.venv\Scripts\python.exe`
+- Package manager: pip
+- VS Code interpreter: `.venv` (Workspace)
+- Automatic terminal activation: Enabled
+
+### Create the Virtual Environment
+
+From the repository root:
+
+```powershell
+py -3.14 -m venv .venv
+```
+
+### Activate the Environment
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Verify the Environment
+
+```powershell
+python --version
+python -m pip --version
+python -c "import sys; print(sys.executable)"
+```
+
+### Recovery Instructions
+
+1. Install Python 3.14.
+2. Clone the `dbre-portfolio` repository.
+3. Open the repository in VS Code.
+4. Create the virtual environment using the command above.
+5. Select `.venv` as the VS Code workspace interpreter.
+6. Install project dependencies when documented.
+
+The `.venv` directory is excluded from Git and must be recreated on a replacement machine.
 
 ## 6. Recovery Principle
 
