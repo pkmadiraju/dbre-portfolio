@@ -32,10 +32,13 @@ override.tf.json
 .vault_pass
 
 # Editors and operating system
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
 
 # Logs and temporary files
 *.log
@@ -45,3 +48,4 @@ temp/
 # Obsidian machine-specific workspace state
 notes/.obsidian/workspace.json
 notes/.obsidian/workspace-mobile.json
+
