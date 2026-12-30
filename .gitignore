@@ -41,3 +41,7 @@ Thumbs.db
 *.log
 tmp/
 temp/
+
+# Obsidian machine-specific workspace state
+notes/.obsidian/workspace.json
+notes/.obsidian/workspace-mobile.json
